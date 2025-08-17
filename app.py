@@ -15,7 +15,7 @@ def create_app():
     db.init_app(app)
     with app.app_context():
         db.create_all()
-        seed_admin_if_empty()
+        #seed_admin_if_empty()
     return app
 
 app = create_app()
